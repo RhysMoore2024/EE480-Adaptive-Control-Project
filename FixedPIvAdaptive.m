@@ -1,4 +1,4 @@
-%% truck_sim.m - fixed PI vs adaptive PI on a flat road
+%% FixedPIvAdaptive.m - fixed PI vs adaptive PI on a flat road
 %   Model:       m*dv/dt = u - b*v
 %   Controller:  u = Kp*e + Ki*integral(e),  e = r - v
 %   Gain rule:   Kp = 0.3*m,  Ki = 0.3*b
