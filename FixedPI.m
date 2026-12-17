@@ -1,4 +1,4 @@
-% truck_sim.m - two fixed PI controllers on a flat road 1k vs 8k
+% FixedPI.m - two fixed PI controllers on a flat road 1k vs 8k
 %   Model:       m*dv/dt = u - b*v
 %   Controller:  u = Kp*e + Ki*integral(e),  e = r - v
 %   Gain rule:   Kp = 0.3*m,  Ki = 0.3*b
